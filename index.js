@@ -36,6 +36,15 @@ function createBot() {
       bot.chat('/login bot112022');
     }, 2000);
   });
+  bot.on('spawn', () => {
+  // Wait 2 seconds after spawning to make sure the plugin is ready
+  setTimeout(() => {
+    // Replace 'YourPassword123' with the actual password you want
+    bot.chat('/register adityabot7121');
+    bot.chat('/login adityabot7121');
+    console.log("Bot attempted to register/login.");
+  }, 2000); 
+});
 
   // Handle errors without crashing the whole script
   bot.on('error', (err) => {
