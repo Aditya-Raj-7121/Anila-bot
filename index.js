@@ -15,7 +15,7 @@ app.listen(port, () => {
 
 // --- 2. BOT CONFIGURATION ---
 const botOptions = {
-  host: 'groupstudysmp69.mcsh.io', // Your server IP
+  host: 'funsmp699.mcsh.io', // Your server IP
   port: 25565,                   // Your server port
   username: 'ANILA',
   version: false,                // Auto-detect version for 1.21
