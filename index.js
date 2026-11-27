@@ -18,7 +18,7 @@ const botOptions = {
   host: 'funsmp699.aternos.me', // Your server IP
   port: 28361,                   // Your server port
   username: 'ANILA',
-  version: false,                // Auto-detect version for 1.21
+  version: 1.26.33,                // Auto-detect version for 1.21
   checkTimeoutInterval: 90000,   // Wait 90s for slow connections
   hideErrors: false
 };
