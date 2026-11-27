@@ -15,8 +15,8 @@ app.listen(port, () => {
 
 // --- 2. BOT CONFIGURATION ---
 const botOptions = {
-  host: 'funsmp699.mcsh.io', // Your server IP
-  port: 25565,                   // Your server port
+  host: 'funsmp699.aternos.me', // Your server IP
+  port: 28361,                   // Your server port
   username: 'ANILA',
   version: false,                // Auto-detect version for 1.21
   checkTimeoutInterval: 90000,   // Wait 90s for slow connections
